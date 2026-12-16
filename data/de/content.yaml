@@ -1,116 +1,113 @@
 BasicInfo:
-  FirstName: Inês
-  LastName: Almeida
-  Photo: img/avatar.jpg
+  FirstName: Eduardo
+  LastName: Reis
+  Photo: https://avatars.githubusercontent.com/u/10910000?s=400&u=be62fc4d2622760dd3ba1739098b6203defa9d8a&v=4
   Contacts:
     - Icon: fas fa-phone
-      Info: +44 123 456 789
+      Info: +49 170 8008928
     - Icon: fas fa-envelope
-      Info: contact@ines-almeida.com
+      Info: eduardo@reis.com.pt
     - Icon: fas fa-globe
-      Info: ines-almeida.com
+      Info: <a class="contact__link" href="https://eduardo.reis.com.pt" target="_blank">eduardo.reis.com.pt</a>
     - Icon: fas fa-map-marker-alt
-      Info: Portugal
+      Info: Hildesheim, Deutschland
 
-Profile: Deutscher Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+Profile: Ich bin Full-Stack-Entwickler und inzwischen Projektmanager. Meine Leidenschaft ist es, Menschen und Technologie miteinander zu verbinden. Im Laufe der Jahre habe ich mich darauf spezialisiert, schwierige, arbeitsintensive manuelle Prozesse in schlanke, automatisierte Systeme zu verwandeln. Ich erkenne gerne die Bedürfnisse vieler Nutzer und entwickle robuste, benutzerfreundliche Werkzeuge, die den Arbeitsalltag erleichtern und effizienter gestalten. Als zentraler Ansprechpartner zwischen Nutzern und Entwicklern scheue ich mich nicht, tief in technische Details einzutauchen, damit Lösungen ihren Zweck wirklich erfüllen.
 
 Experience:
-  - Employer: Super Coole Firma
-    Place: Oxford, UK
+  - Employer: Robert Bosch GmbH
+    Place: Hildesheim, Deutschland
     Positions:
-      - Title: Software Entwicklerin
-        Date: Jan 2020 - Jetzt
+      - Title: Softwareprojektleiter / Projektmanager
+        Date: Apr 2012 - heute
         Details:
-          - Arcu vitae elementum curabitur vitae nunc sed velit
-          - Viverra aliquet eget sit amet tellus cras adipiscing
-          - Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat
-          - Nisl tincidunt eget nullam non nisi est
-          - Sed viverra tellus in hac.
-          - Lorem ipsum dolor sit amet, consectetur adipiscing elit
-        Badges: ['Python', 'Django', 'OOP', 'Javascript', 'HTML', 'CSS', 'Agile']
-      - Title: Software Testerin
-        Date: Mar 2019 - Jan 2020
-        Details:
-          - Nisl tincidunt eget nullam non nisi est
-          - Sed viverra tellus in hac.
-          - Lorem ipsum dolor sit amet, consectetur adipiscing elit
-        Badges: ['Python', 'BDD', 'Selenium', 'OOP', 'Agile']
-  - Employer: Eine andere Supertolle Firma
-    Place: Lisbon, PT
+          - Leitung von Softwareentwicklungsprojekten für die Produktionsumgebung, beispielsweise zur Datenerfassung und -anzeige.
+          - Zentrale Anlaufstelle für die Kommunikation zwischen Entwicklung, externen Lieferanten und internen Kunden.
+          - Übersetzung komplexer Anforderungen in umsetzbare technische Ziele und Sicherstellung der Abstimmung zwischen interdisziplinären Teams.
+          - Einführung von Prozessautomatisierung und Berichtswerkzeugen, um manuelle Arbeit zu reduzieren und die Projekttransparenz zu verbessern.
+        Badges: ['Projektmanagement', 'Java', 'SQL', 'Oracle', 'HTML/CSS', 'JIRA', 'Docker', 'git']
+
+  - Employer: Bosch Car Multimedia Portugal
+    Place: Braga, Portugal
     Positions:
-      - Title: Flow Cytometry Resource Specialist
-        Date: Jan 2018 - Mar 2019
+      - Title: Softwareentwickler
+        Date: Jan 2010 - Apr 2012
         Details:
-          - Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat
-          - Nisl tincidunt eget nullam non nisi est
-          - Sed viverra tellus in hac.
-          - Lorem ipsum dolor sit amet, consectetur adipiscing elit
-        Badges: ['Python', 'HTML', 'CSS', 'C#/Unity']
-  - Employer: Institute of Neural Engineering
-    Place: Graz, AT
+          - Konzeption und Implementierung interner Werkzeuge zur Automatisierung von Produktionssystemen, etwa für Etikettierung und Benachrichtigungen.
+          - Schaffung der Grundlage für ein zentrales Benachrichtigungssystem, das noch heute im Einsatz ist.
+          - Erstellung von Dashboards und Berichtswerkzeugen zur Visualisierung von Kennzahlen und zur Steigerung der Teameffizienz.
+        Badges: ['PHP', 'Oracle SQL', 'MySQL', 'HTML', 'CSS', 'Datenvisualisierung']
+
+  - Employer: ITGest
+    Place: Matosinhos, Portugal
     Positions:
-      - Title: Master's Thesis Research Intern
-        Date: Oct 2016 - Jun 2017
+      - Title: IT-Fachberater
+        Date: Juli 2008 - Jan 2010
         Details:
-          - Arcu vitae elementum curabitur vitae nunc sed velit
-          - Viverra aliquet eget sit amet tellus cras adipiscing
-          - Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat
-          - Nisl tincidunt eget nullam non nisi est
-        Badges: ['Python', 'MATLAB', 'Data Processing', 'Paradigm Design']
+          - Implementierung und Wartung von ERP-Systemen
+          - Erstellung und Pflege von Websites
+          - Implementierung von Netzwerken und allgemeine IT-Beratung
+        Badges: ['ERP', 'MSSQL Server', 'Windows Server', 'Cisco-Netzwerke']
 
 Education:
-  - Course: BSc & MSc in Biomedical Engineering and Biophysics
-    Place: University of Lisbon
-    Date: Sep 2012 - Nov 2017
-    Details: Specialised in data analysis
+  - Course: Diplom in Elektronik- und Informatikingenieurwesen
+    Place: Universität Lusíada - V.N. Famalicão
+    Date: Sep 2001 - Dez 2007
+    Details: Spezialisierung auf Datenanalyse und -präsentation.
+    Badges: ['Projektmanagement', 'Mathematik', 'Programmierung', 'Elektronik', 'Datenbanken', 'Automatisierung', 'Robotik', 'Mikroprozessoren']
 
 Skills:
-  - Family: Programming
+  - Family: Programmierung
     Items:
-      - Python
-      - HTML (including Jinja)
+      - Java
+      - HTML
       - Javascript
       - CSS
-      - SASS
-      - SQL
-      - C#
-      - Bash
-      - MATLAB
+      - Oracle SQL
+      - PHP
+      - Visual Basic
+      - Linux bash
   - Family: Frameworks
     Items:
-      - Django
-      - Flask
-      - Hugo
-      - React
-  - Family: Developer Tools
+      - Eclipse
+      - Apache httpd Server
+      - Tomcat
+      - Vaadin
+      - JasperReports
+      - node
+      - gradle
+  - Family: Entwicklungswerkzeuge
     Items:
       - Git
       - Docker
       - Jenkins
-      - AWS
-  - Family: Misc
+      - Azure
+  - Family: Sonstiges
     Items:
-      - Adobe Tools
+      - Windows Server
+      - Linux CLI
       - LaTeX
 
 Languages:
-  - Name: Portuguese
-    Level: Native
-  - Name: English
+  - Name: Portugiesisch
+    Level: Muttersprache
+  - Name: Englisch
     Level: C2
-  - Name: Spanish
-    Level: B1
-  - Name: German
-    Level: B1
+  - Name: Deutsch
+    Level: B2->C1
+  - Name: Französisch
+    Level: A2
 
 Diplomas:
-  - ISTQB Tester Certification (2019)
-  - English Cambridge CAE (2009)
+  - Diplom in Elektronik- und Informatikingenieurwesen (2007)
+  - Cambridge Certificate in Advanced English (2000)
 
 Interests:
-  - Bouldering
-  - Cooking
-  - Windsurfing
-  - Bossa Nova
-  - Design
-  - Languages
+  - Computerspiele
+  - PC-Bau
+  - Homelabbing
+  - 3D-Druck
+  - Drohnenfliegen
+  - Aquaristik
+  - Gitarre
+  - Schach

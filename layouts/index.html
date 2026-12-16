@@ -1,0 +1,46 @@
+{{ $data := or (index .Site.Data .Site.Language.Lang).content .Site.Data.content }}
+{{ .Scratch.Set "data" $data }}
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Lang }}">
+    {{ partial "head.html" . }}
+<body>
+    <div class="content">
+        {{ range .Translations }}
+        <a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}" lang="{{ .Language.Lang }}"
+           aria-label="{{ if eq .Language.Lang "de" }}Deutsch{{ else }}English{{ end }}"
+           title="{{ if eq .Language.Lang "de" }}Deutsch{{ else }}English{{ end }}"
+           style="position:absolute;top:0.8rem;left:1rem;z-index:1;line-height:0" class="language-switch">
+            {{ if eq .Language.Lang "de" }}
+            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="20" viewBox="0 0 30 20" aria-hidden="true"><path fill="#000" d="M0 0h30v20H0z"/><path fill="#d00" d="M0 6.67h30V20H0z"/><path fill="#ffce00" d="M0 13.33h30V20H0z"/></svg>
+            {{ else }}
+            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="20" viewBox="0 0 60 40" aria-hidden="true"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="M0 0l60 40M60 0L0 40"/><path stroke="#c8102e" stroke-width="4" d="M0 0l60 40M60 0L0 40"/><path stroke="#fff" stroke-width="12" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="6" d="M30 0v40M0 20h60"/></svg>
+            {{ end }}
+        </a>
+        {{ end }}
+        <style>@media print { .language-switch { display: none; } }</style>
+        {{ if .Site.Params.swapColumns }}
+        <div class="content__left content__swapped__left">
+        {{ else }}
+        <div class="content__left">
+        {{ end }}
+            <h1 class="mainHeading">{{ $data.BasicInfo.FirstName }} <span>{{ $data.BasicInfo.LastName }}</span></h1>
+            {{ partial "_profile.html" $data }}
+            {{ partial "_experience.html" $data }}
+            {{ partial "_education.html" $data }}
+            {{ partial "_references.html" $data }}
+        </div>
+        {{ if .Site.Params.swapColumns }}
+        <div class="content__right content__swapped__right">
+        {{ else }}
+        <div class="content__right">
+        {{ end }}
+            {{ partial "_avatar.html" $data }}
+            {{ partial "_contacts.html" $data }}
+            {{ partial "_skills.html" $data }}
+            {{ partial "_languages.html" $data }}
+            {{ partial "_diplomas.html" $data }}
+            {{ partial "_interests.html" $data }}
+        </div>
+    </div>
+</body>
+</html>

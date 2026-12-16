@@ -10,6 +10,16 @@ baseURL = "https://eduardo.reis.com.pt/"
 title = "Eduardo Reis - CV"
 #googleAnalytics = ""
 
+[languages]
+  [languages.en]
+    languageCode = "en-US"
+    languageName = "English"
+    weight = 1
+  [languages.de]
+    languageCode = "de-DE"
+    languageName = "Deutsch"
+    weight = 2
+
 [params]
 enableMetaTags = true
 colorLight = "#fff"

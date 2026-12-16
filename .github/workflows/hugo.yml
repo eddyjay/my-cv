@@ -30,12 +30,15 @@ jobs:
           extended: true
 
       - name: Build
-        run: hugo --minify
+        run: |
+          hugo --minify --destination ./site-output
+          test -s ./site-output/index.html
+          test -s ./site-output/de/index.html
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./public
+          path: ./site-output
 
   deploy:
     if: github.event_name != 'pull_request'
