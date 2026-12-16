@@ -31,9 +31,9 @@ jobs:
 
       - name: Build
         run: |
-          hugo --minify --destination ./site-output
-          test -s ./site-output/index.html
-          test -s ./site-output/de/index.html
+          hugo --minify --destination ./site-output/cv
+          test -s ./site-output/cv/index.html
+          test -s ./site-output/cv/de/index.html
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
